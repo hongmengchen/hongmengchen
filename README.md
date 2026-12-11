@@ -1,4 +1,6 @@
-<img src="assets/github-profile-header.png" alt="鸿蒙初开 · Hongmeng Chen。秩序创造自由，开源创造未来。" width="100%">
+<p align="center">
+  <img src="assets/github-profile-header-animated.gif" alt="鸿蒙初开 · Hongmeng Chen。秩序创造自由，开源创造未来。" width="80%">
+</p>
 
 关注内容工程、开源协作与长期主义。用结构化与节奏降低混乱成本，以开放协作沉淀方法与工具。
 
